@@ -8,11 +8,11 @@
 > **Proyek Analisis Data End-to-End** yang memproses data katalog raksasa Amazon menjadi wawasan strategis untuk mengoptimalkan anggaran promosi, menghentikan perang harga yang tidak efektif, dan memetakan segmentasi produk bagi tim Pricing, Merchandising, dan Marketing[cite: 4, 16].
 
 ### 🔗 Quick Links
-*   📈 **[Live Dashboard - Looker Studio](MASUKKAN_LINK_LOOKER_STUDIO_ANDA_DI_SINI)**
+*   📈 **[Live Dashboard - Looker Studio]([MASUKKAN_LINK_LOOKER_STUDIO_ANDA_DI_SINI](https://datastudio.google.com/reporting/e9402e37-7b2e-4979-9b51-d54690bbafb1))**
 *   📄 **[Executive Summary Report (PDF)](reports/Amazon_Products_Analysis_Report.pdf)**
-*   📓 **[Statistical Analysis Notebook (Colab)](notebooks/Amazon_Products_Final_Analysis.ipynb)**
+*   📓 **[Statistical Analysis Notebook (Colab)](https://colab.research.google.com/drive/1t_VE9q78Iiao1OVfLjE9Wd51BwynMOgy?usp=sharingb)**
 *   🗄️ **[Original Dataset (Kaggle)](https://www.kaggle.com/datasets/lokeshparab/amazon-products-dataset/data?select=Amazon-Products.csv)**
-
+*   🗄️ **[Data Cleaning (SQL)](belum)**
 ---
 
 ## 📌 1. Konteks Bisnis & Pernyataan Masalah
