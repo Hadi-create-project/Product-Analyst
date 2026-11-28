@@ -12,7 +12,7 @@
 *   📄 **[Executive Summary Report (PDF)](reports/Amazon_Products_Analysis_Report.pdf)**
 *   📓 **[Statistical Analysis Notebook (Colab)](https://colab.research.google.com/drive/1t_VE9q78Iiao1OVfLjE9Wd51BwynMOgy?usp=sharingb)**
 *   🗄️ **[Original Dataset (Kaggle)](https://www.kaggle.com/datasets/lokeshparab/amazon-products-dataset/data?select=Amazon-Products.csv)**
-*   🗄️ **[Data Cleaning (SQL)](belum)**
+*   🗄️ **[Data Cleaning (SQL)](amazon_products_cleaning.sql)**
 ---
 
 ## 📌 1. Konteks Bisnis & Pernyataan Masalah
